@@ -1,0 +1,346 @@
+.cars {
+  padding: 30px;
+  color: #ffffff;
+}
+
+.cars__wrapper {
+  background: linear-gradient(135deg, #11123b, #08091f);
+  padding: 28px;
+  border-radius: 18px;
+  min-height: 100vh;
+}
+
+.cars__header,
+.car-list-top,
+.form-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 22px;
+}
+
+.cars__header h2 {
+  font-size: 28px;
+  margin-bottom: 6px;
+}
+
+.cars__header p {
+  color: #a9a9c8;
+  font-size: 15px;
+}
+
+.add-car-btn {
+  background: #01d293;
+  color: #ffffff;
+  border: none;
+  padding: 12px 18px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.car-stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+  margin-bottom: 28px;
+}
+
+.car-stat-card {
+  background: #141544;
+  border: 1px solid #25265f;
+  padding: 22px;
+  border-radius: 16px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.car-stat-card span {
+  width: 48px;
+  height: 48px;
+  background: rgba(1, 210, 147, 0.15);
+  color: #01d293;
+  border-radius: 14px;
+  display: grid;
+  place-items: center;
+  font-size: 24px;
+}
+
+.car-stat-card h3 {
+  font-size: 26px;
+  margin-bottom: 4px;
+}
+
+.car-stat-card p {
+  color: #a9a9c8;
+  font-size: 14px;
+}
+
+.danger-card span {
+  background: rgba(255, 78, 78, 0.15);
+  color: #ff4e4e;
+}
+
+.car-form-card,
+.car-list-card {
+  background: #101136;
+  border: 1px solid #25265f;
+  border-radius: 18px;
+  padding: 24px;
+  margin-bottom: 28px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.25);
+}
+
+.form-header h3,
+.car-list-top h3 {
+  font-size: 20px;
+}
+
+.close-btn {
+  background: #1c1d4f;
+  color: #ffffff;
+  border: none;
+  width: 36px;
+  height: 36px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 20px;
+}
+
+.car-form {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.form-group label {
+  color: #d6d6f2;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.form-group input,
+.form-group select,
+.car-search input,
+.status-filter {
+  background: #08091f;
+  border: 1px solid #2f306d;
+  color: #ffffff;
+  padding: 12px 14px;
+  border-radius: 10px;
+  outline: none;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.car-search input:focus,
+.status-filter:focus {
+  border-color: #01d293;
+}
+
+.form-actions {
+  grid-column: span 3;
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+}
+
+.cancel-btn,
+.save-btn {
+  border: none;
+  padding: 12px 20px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.cancel-btn {
+  background: #2d2e66;
+  color: #ffffff;
+}
+
+.save-btn {
+  background: #01d293;
+  color: #ffffff;
+}
+
+.car-tools {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.car-search {
+  background: #08091f;
+  border: 1px solid #2f306d;
+  padding: 0 12px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.car-search i {
+  color: #01d293;
+}
+
+.car-search input {
+  border: none;
+  padding: 12px 4px;
+  width: 250px;
+}
+
+.table-wrapper {
+  overflow-x: auto;
+}
+
+.car-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.car-table th {
+  color: #01d293;
+  font-weight: 600;
+  font-size: 14px;
+  text-align: left;
+  padding: 15px;
+  border-bottom: 1px solid #2f306d;
+}
+
+.car-table td {
+  padding: 16px 15px;
+  border-bottom: 1px solid #23245a;
+  color: #d7d7ee;
+  font-size: 14px;
+}
+
+.car-table tr:hover {
+  background: rgba(255, 255, 255, 0.03);
+}
+
+.car-info {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.car-avatar {
+  width: 38px;
+  height: 38px;
+  background: #01d293;
+  color: #ffffff;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  font-size: 18px;
+}
+
+.status {
+  padding: 6px 13px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.status.available {
+  background: rgba(1, 210, 147, 0.15);
+  color: #01d293;
+}
+
+.status.booked {
+  background: rgba(41, 121, 255, 0.15);
+  color: #6fa8ff;
+}
+
+.status.maintenance {
+  background: rgba(255, 193, 7, 0.15);
+  color: #ffc107;
+}
+
+.status.unavailable {
+  background: rgba(255, 78, 78, 0.15);
+  color: #ff4e4e;
+}
+
+.action-btn {
+  border: none;
+  width: 34px;
+  height: 34px;
+  border-radius: 9px;
+  cursor: pointer;
+  color: #ffffff;
+  margin-right: 8px;
+  font-size: 16px;
+}
+
+.action-btn.edit {
+  background: #2979ff;
+}
+
+.action-btn.delete {
+  background: #ff4e4e;
+}
+
+.empty-message {
+  text-align: center;
+  color: #aaa !important;
+  padding: 30px !important;
+}
+
+@media only screen and (max-width: 1200px) {
+  .car-stats {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .car-form {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .form-actions {
+    grid-column: span 2;
+  }
+}
+
+@media only screen and (max-width: 768px) {
+  .cars {
+    padding: 18px;
+  }
+
+  .cars__header,
+  .car-list-top,
+  .form-header,
+  .car-tools {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 14px;
+  }
+
+  .car-stats,
+  .car-form {
+    grid-template-columns: 1fr;
+  }
+
+  .form-actions {
+    grid-column: span 1;
+    flex-direction: column;
+  }
+
+  .cancel-btn,
+  .save-btn,
+  .car-search,
+  .car-search input,
+  .status-filter {
+    width: 100%;
+  }
+}
